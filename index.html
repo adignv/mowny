@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mowny - Pengelola Keuangan Pribadi</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body class="login-body">
+    
+    <header class="main-header">
+        <div class="logo">Mowny</div> 
+        
+        <button class="menu-toggle" aria-label="Toggle navigation" id="menu-toggle">
+            &#9776; </button>
+        
+        <nav class="main-nav" id="main-nav">
+            <a href="index.html" class="active">Home</a> 
+            <a href="tentang.html">Tentang</a> 
+            <a href="fitur.html">Fitur</a>   
+            <a href="kontak.html">Kontak</a> 
+        </nav>
+        <a href="index.html" class="btn-primary">Masuk</a>
+    </header>
+
+    <main class="hero-section">
+        <div class="hero-content">
+            <h1 class="hero-title">Kontrol Penuh Keuangan Anda dengan <span class="highlight">Mowny</span>.</h1>
+            <p class="hero-subtitle">Mulai kelola pemasukan, pengeluaran, dan capai tujuan finansial Anda hari ini, gratis!</p>
+            <a href="#login-page" class="btn-secondary">Mulai Sekarang</a>
+        </div>
+
+        <div class="login-box-container" id="login-page">
+            <div class="login-box">
+                <h2>Selamat Datang!</h2>
+                <form id="login-form">
+                    <div class="form-group">
+                        <label for="username">Nama Pengguna:</label>
+                        <input type="text" id="username" placeholder="Masukkan nama Anda" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="password">Kata Sandi (Apa Saja):</label>
+                        <input type="password" id="password" placeholder="Masukkan kata sandi (acak)" required>
+                    </div>
+                    <button type="submit">MASUK KE DASHBOARD</button>
+                </form>
+                <p class="login-note">Catatan: Aplikasi ini menggunakan Local Storage. Kata sandi tidak disimpan.</p>
+            </div>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
